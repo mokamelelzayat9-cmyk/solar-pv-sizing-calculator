@@ -2,7 +2,9 @@
 
 A single-file web calculator for sizing an off-grid solar PV system. Enter the load, the sun and the losses, and it returns the array size, the number of panels, the inverter and the battery bank, with every formula shown on the page.
 
-Open `index.html` in any browser, or use the hosted version on GitHub Pages. No build step, no dependencies, nothing is sent anywhere: all the arithmetic runs in the page.
+Live: https://mokamelelzayat9-cmyk.github.io/solar-pv-sizing-calculator/
+
+Open `index.html` in any browser, or use the live link. No build step, no dependencies, nothing is sent anywhere: all the arithmetic runs in the page.
 
 ## Inputs
 
